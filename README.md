@@ -29,6 +29,20 @@ Actualmente estoy profundizando en el uso de **Inteligencia Artificial como herr
 
 ## 📌 Proyectos destacados
 
+### 🔬 Teoría Estructural del Sudoku mediante Grillas (`4×4`, `9×9`, `16×16` y `25×25`)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24898474.svg)](https://doi.org/10.5281/zenodo.24898474)
+[![Portal Interactivo 3D/4D](https://img.shields.io/badge/Portal_Web_3D%2F4D-GitHub_Pages-38bdf8)](https://miguelquinteiro.github.io/Teoria-Estructural-Sudoku-Grillas/)
+[![YouTube](https://img.shields.io/badge/Video_Divulgativo-YouTube_6_min-ef4444)](https://youtu.be/GNo_ex2OfgI)
+
+Síntesis consolidada de **15 años de investigación independiente** (colaboración Humano–IA) sobre la arquitectura algebraica, geométrica y espectral del Sudoku sobre el cristal de Grillas $\mathcal{T}_b \cong (S_b)^{2b}$:
+
+* **Fórmula Positiva Dual (`uint128`):** reproduce desde cero los $6{.}670{.}903{.}752{.}021{.}072{.}936{.}960$ Sudokus $9\times 9$ en **$8{,}17\;\text{s}$** sin backtracking ni signos negativos.
+* **Biblioteca científica con DOI del CERN (Zenodo):** Monografía Unificada (`v2.0.4`, 34 págs.), 4 Notas Técnicas (incluyendo Frontera Espectral Hecke $16\times 16$), Glosario y código auditable C++17/Python (`SHA-256`).
+* **Visualizadores WebGL 3D/4D en vivo:** [Portal Interactivo](https://miguelquinteiro.github.io/Teoria-Estructural-Sudoku-Grillas/) · [Repositorio Oficial](https://github.com/MiguelQuinteiro/Teoria-Estructural-Sudoku-Grillas) · [Video YouTube](https://youtu.be/GNo_ex2OfgI)
+
+---
+
 ### 🔢 Sudoku Transformations Engine
 
 Sistema para generar y analizar transformaciones geométricas del Sudoku 9x9
