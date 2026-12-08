@@ -34,6 +34,8 @@ Actualmente estoy profundizando en el uso de **Inteligencia Artificial como herr
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24898474.svg)](https://doi.org/10.5281/zenodo.24898474)
 [![Portal Interactivo 3D/4D](https://img.shields.io/badge/Portal_Web_3D%2F4D-GitHub_Pages-38bdf8)](https://miguelquinteiro.github.io/Teoria-Estructural-Sudoku-Grillas/)
 [![YouTube](https://img.shields.io/badge/Video_Divulgativo-YouTube_6_min-ef4444)](https://youtu.be/GNo_ex2OfgI)
+[![Flickr](https://img.shields.io/badge/Galer%C3%ADa_Arte_Matem%C3%A1tico-Flickr_147_obras-a78bfa)](https://www.flickr.com/photos/160460775@N03/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40miguel.quinteiro-ec4899)](https://www.instagram.com/miguel.quinteiro/)
 [![Cafecito](https://img.shields.io/badge/Apoyar_Investigaci%C3%B3n-Cafecito_AR-f5b942)](https://cafecito.app/miguelquinteiro)
 [![Ko-fi](https://img.shields.io/badge/Support_Research-Ko--fi_%2F_PayPal-38bdf8)](https://ko-fi.com/miguelquinteiro)
 
@@ -41,7 +43,7 @@ Síntesis consolidada de **15 años de investigación independiente** (colaborac
 
 * **Fórmula Positiva Dual (`uint128`):** reproduce desde cero los $6{.}670{.}903{.}752{.}021{.}072{.}936{.}960$ Sudokus $9\times 9$ en **$8{,}17\;\text{s}$** sin backtracking ni signos negativos.
 * **Biblioteca científica con DOI del CERN (Zenodo):** Monografía Unificada (`v2.0.4`, 34 págs.), 4 Notas Técnicas (incluyendo Frontera Espectral Hecke $16\times 16$), Glosario y código auditable C++17/Python (`SHA-256`).
-* **Visualizadores WebGL 3D/4D en vivo:** [Portal Interactivo](https://miguelquinteiro.github.io/Teoria-Estructural-Sudoku-Grillas/) · [Repositorio Oficial](https://github.com/MiguelQuinteiro/Teoria-Estructural-Sudoku-Grillas) · [Video YouTube](https://youtu.be/GNo_ex2OfgI) · [Cafecito AR](https://cafecito.app/miguelquinteiro) · [Ko-fi / PayPal](https://ko-fi.com/miguelquinteiro)
+* **Visualizadores WebGL 3D/4D en vivo:** [Portal Interactivo](https://miguelquinteiro.github.io/Teoria-Estructural-Sudoku-Grillas/) · [Repositorio Oficial](https://github.com/MiguelQuinteiro/Teoria-Estructural-Sudoku-Grillas) · [Video YouTube](https://youtu.be/GNo_ex2OfgI) · [Galería Flickr (147 obras)](https://www.flickr.com/photos/160460775@N03/) · [Instagram](https://www.instagram.com/miguel.quinteiro/) · [Cafecito AR](https://cafecito.app/miguelquinteiro) · [Ko-fi / PayPal](https://ko-fi.com/miguelquinteiro)
 
 ---
 
